@@ -1,0 +1,4 @@
+﻿Map,Success,Path Length,Searched Nodes,Average Runtime (ms)
+Simple,True,26,75,0.094121
+Medium,True,28,93,0.121595
+Complex,True,56,113,0.136717
